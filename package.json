@@ -1,0 +1,17 @@
+{
+  "name": "minor-project02",
+  "version": "1.0.0",
+  "description": "Anonymous Confession Wall",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend/vite-project && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
